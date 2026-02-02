@@ -1,0 +1,8 @@
+alias k="kubectl"
+alias kget="k get"
+alias kd="k describe"
+alias kgetp="k get pods"
+alias ns="namespace"
+alias kns="k config set-context --current --namespace"
+alias ll="ls -la"
+alias ns="namespace"
